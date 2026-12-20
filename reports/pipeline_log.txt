@@ -1,0 +1,32 @@
+>>> scripts/score_risks.py
+id                                                        risk  score     band  residual_score residual_band
+R1                                                 Missed fake     15     High              10          High
+R2                                                 False alarm      9   Medium               6        Medium
+R3              Unseen generation methods (distribution shift)     16 Critical              12          High
+R4                  Fragility to compression / blur / resizing     16 Critical              16      Critical
+R5 Optimistic test scores (possible identity / source leakage)      9   Medium               6        Medium
+R6                       Privacy: face images stored or leaked     10     High               5        Medium
+R7                                             Automation bias     12     High               9        Medium
+R8                          Performance drift after deployment     12     High               8        Medium
+R9                                         Adversarial evasion     12     High              12          High
+{
+  "n_risks": 9,
+  "average_initial_score": 12.33,
+  "average_residual_score": 9.33,
+  "percent_reduction": 24.3,
+  "initial_bands": {
+    "High": 5,
+    "Medium": 2,
+    "Critical": 2
+  },
+  "residual_bands": {
+    "Medium": 5,
+    "High": 3,
+    "Critical": 1
+  },
+  "note": "Scores are illustrative / expert judgment (course method), not measured, except where `evidence` cites a measured rate."
+}
+>>> scripts/make_model_card.py
+model_card.md, data_card.md and README results block updated
+>>> scripts/update_traceability_status.py
+15/15 rows done 

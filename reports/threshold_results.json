@@ -1,0 +1,22 @@
+{
+  "policy_version": "v1",
+  "target_pct": 2,
+  "t_low": 0.2271,
+  "t_high": 0.6818,
+  "validation": {
+    "share_sent_to_human": 0.059333333333333335,
+    "auto_passed_fake_rate": 0.02,
+    "auto_flagged_real_rate": 0.02,
+    "accuracy_on_auto_decided": 0.9787384833451452,
+    "n_auto_decided": 28220,
+    "n": 30000
+  },
+  "test": {
+    "share_sent_to_human": 0.10729023383768914,
+    "auto_passed_fake_rate": 0.022942461762563728,
+    "auto_flagged_real_rate": 0.041936079807869946,
+    "accuracy_on_auto_decided": 0.9637390857729841,
+    "n_auto_decided": 9735,
+    "n": 10905
+  }
+}

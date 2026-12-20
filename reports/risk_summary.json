@@ -1,0 +1,17 @@
+{
+  "n_risks": 9,
+  "average_initial_score": 12.33,
+  "average_residual_score": 9.33,
+  "percent_reduction": 24.3,
+  "initial_bands": {
+    "High": 5,
+    "Medium": 2,
+    "Critical": 2
+  },
+  "residual_bands": {
+    "Medium": 5,
+    "High": 3,
+    "Critical": 1
+  },
+  "note": "Scores are illustrative / expert judgment (course method), not measured, except where `evidence` cites a measured rate."
+}

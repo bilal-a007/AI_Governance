@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-19T03:42:07",
+  "git_commit": "no commits yet",
+  "torch": "2.12.0.dev20260408+cu128",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "seed": 42,
+  "config": {
+    "seed": 42,
+    "img_size": 128,
+    "batch_size": 32,
+    "epochs": 25,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler_patience": 3,
+    "scheduler_factor": 0.5,
+    "early_stop_patience": 5,
+    "samples_per_class": 15000,
+    "num_workers": 2,
+    "quick": {
+      "img_size": 64,
+      "epochs": 3,
+      "early_stop_patience": 2,
+      "samples_per_class": 1000
+    },
+    "paths": {
+      "data_dir": "data/Dataset",
+      "models_dir": "models",
+      "reports_dir": "reports",
+      "logs_dir": "logs",
+      "governance_dir": "governance"
+    },
+    "model_version": "deepfake_cnn_v1",
+    "weights_file": "models/deepfake_cnn_v1.pth",
+    "policy": {
+      "target_pct": 5,
+      "policy_version": "v1",
+      "health_floor_margin_pts": 5
+    }
+  }
+}

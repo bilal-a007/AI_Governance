@@ -1,0 +1,13 @@
+{
+  "policy_version": "v1",
+  "chosen_on": "validation set",
+  "target_pct_auto_passed_fakes": 2,
+  "t_low": 0.2271,
+  "t_high": 0.6818,
+  "health_check": {
+    "validation_fake_recall": 0.9488,
+    "floor_margin_pts": 5,
+    "fake_recall_floor": 0.8988,
+    "status": "adopted (policy v1)"
+  }
+}

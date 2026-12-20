@@ -1,0 +1,7 @@
+{
+  "folder": "Test",
+  "n": 1000,
+  "fake_recall": 0.936,
+  "floor": 0.8988,
+  "status": "OK"
+}

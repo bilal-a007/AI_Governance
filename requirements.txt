@@ -1,0 +1,11 @@
+# Main libraries. Install PyTorch separately from the official CUDA 12.8+ index (RTX 50-series), see docs/HOW_TO_RUN.md
+torch
+torchvision
+numpy
+pandas
+matplotlib
+pillow
+gradio
+pytest
+pyyaml
+# scikit-learn is NOT needed: metrics are computed in src/evaluate.py with plain numpy (easier to explain).

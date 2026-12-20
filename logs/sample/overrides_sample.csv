@@ -1,0 +1,2 @@
+timestamp,image_sha256,model_zone,human_decision,reason
+2026-12-19T03:57:49,82be9f7aab6345f08f7a6524f7b1c16d5affe3e4d66649fcfd6fa585bd26b2ea,Likely Real,Real,Sample entry for the demo: reviewer checked the photo manually

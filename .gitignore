@@ -1,0 +1,12 @@
+data/
+*.zip
+__pycache__/
+.venv/
+.deps/
+logs/*
+!logs/sample/
+models/*
+!models/deepfake_cnn_v1.pth
+reports/quick/
+*.pyc
+.pytest_cache/

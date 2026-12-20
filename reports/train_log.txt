@@ -1,0 +1,44 @@
+Train: 30000 {'Fake': 15000, 'Real': 15000} | Val: 30000 {'Fake': 15000, 'Real': 15000}
+cnn: 9,629,089 trainable parameters
+Epoch [01/25] train loss 0.7008 acc 0.5355 | val loss 0.6734 acc 0.5906
+  best model saved
+Epoch [02/25] train loss 0.5283 acc 0.7358 | val loss 0.4103 acc 0.8206
+  best model saved
+Epoch [03/25] train loss 0.3333 acc 0.8573 | val loss 0.2907 acc 0.8693
+  best model saved
+Epoch [04/25] train loss 0.2471 acc 0.8991 | val loss 0.2439 acc 0.8942
+  best model saved
+Epoch [05/25] train loss 0.2045 acc 0.9184 | val loss 0.2266 acc 0.8980
+  best model saved
+Epoch [06/25] train loss 0.1874 acc 0.9271 | val loss 0.2154 acc 0.9047
+  best model saved
+Epoch [07/25] train loss 0.1698 acc 0.9344 | val loss 0.1773 acc 0.9237
+  best model saved
+Epoch [08/25] train loss 0.1572 acc 0.9380 | val loss 0.1762 acc 0.9245
+  best model saved
+Epoch [09/25] train loss 0.1487 acc 0.9422 | val loss 0.1511 acc 0.9378
+  best model saved
+Epoch [10/25] train loss 0.1371 acc 0.9461 | val loss 0.1974 acc 0.9197
+Epoch [11/25] train loss 0.1316 acc 0.9499 | val loss 0.1495 acc 0.9383
+  best model saved
+Epoch [12/25] train loss 0.1263 acc 0.9508 | val loss 0.1511 acc 0.9377
+Epoch [13/25] train loss 0.1237 acc 0.9522 | val loss 0.1359 acc 0.9423
+  best model saved
+Epoch [14/25] train loss 0.1146 acc 0.9557 | val loss 0.1464 acc 0.9390
+Epoch [15/25] train loss 0.1112 acc 0.9560 | val loss 0.1334 acc 0.9438
+  best model saved
+Epoch [16/25] train loss 0.1098 acc 0.9566 | val loss 0.1364 acc 0.9416
+Epoch [17/25] train loss 0.1085 acc 0.9586 | val loss 0.1303 acc 0.9464
+  best model saved
+Epoch [18/25] train loss 0.1021 acc 0.9607 | val loss 0.1303 acc 0.9444
+  best model saved
+Epoch [19/25] train loss 0.1005 acc 0.9612 | val loss 0.1302 acc 0.9496
+  best model saved
+Epoch [20/25] train loss 0.0970 acc 0.9621 | val loss 0.1325 acc 0.9486
+Epoch [21/25] train loss 0.0962 acc 0.9636 | val loss 0.2021 acc 0.9314
+Epoch [22/25] train loss 0.0980 acc 0.9608 | val loss 0.1080 acc 0.9563
+  best model saved
+Epoch [23/25] train loss 0.0946 acc 0.9625 | val loss 0.1180 acc 0.9511
+Epoch [24/25] train loss 0.0911 acc 0.9653 | val loss 0.1728 acc 0.9378
+Epoch [25/25] train loss 0.0886 acc 0.9659 | val loss 0.1384 acc 0.9416
+Saved weights to models/deepfake_cnn_v1.pth

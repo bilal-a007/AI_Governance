@@ -1,0 +1,5 @@
+timestamp,image_sha256,fake_score,zone,model_version,policy_version
+2026-12-19T03:57:49,5ae16ece5c092d91732231f94079020b04c6960656cbc69cbc74902d66eb107b,0.953520,Likely Fake,deepfake_cnn_v1,v1
+2026-12-19T03:57:49,608eefc01a4647f86b51261930551db14718707e7e0a51e9c9ae205962fa8b60,0.999998,Likely Fake,deepfake_cnn_v1,v1
+2026-12-19T03:57:49,3156dd569a79fc37fd6dc54b375ff195bdbc77fbb39c1110622e7fe549d42eb6,0.001311,Likely Real,deepfake_cnn_v1,v1
+2026-12-19T03:57:49,82be9f7aab6345f08f7a6524f7b1c16d5affe3e4d66649fcfd6fa585bd26b2ea,0.014243,Likely Real,deepfake_cnn_v1,v1
